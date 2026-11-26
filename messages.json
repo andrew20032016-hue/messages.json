@@ -1,4 +1,17 @@
+
 {
   "version": 1,
-  "messages": [Привет, бедолага]
+  "messages": [
+    {
+      "id": "welcome_001",
+      "type": "news",
+      "recipient": "all",
+      "title": "Приветствие",
+      "body": "Привет, бедолага!",
+      "reward": 0,
+      "publishedAt": "2026-11-26T00:00:00Z",
+      "expiresAt": null
+    }
+  ]
 }
+
